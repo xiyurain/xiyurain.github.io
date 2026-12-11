@@ -14,6 +14,11 @@ I've recently obtained my Ph.D. from the [School of Informatics](https://informa
 <br>
 
 # Publications
+### 2027
+* __[ICSE ’27] QuTuner: Feature-and Learning-Guided Optimization Pass Tuning for Quantum Compilers__ <br>
+Ming Zhong, <u>Xiangyu Ren</u>, Jinglei Cheng, Shaohua Li, Zhiding Liang. <br>
+The 49th IEEE/ACM International Conference on Software Engineering (_ICSE ’26_). <br>
+
 ### 2026
 * __[MICRO ’26] A Spatial-Topology Preserving Compiler for Quantum Many-Body Systems Simulation__ <br>
 <u>Xiangyu Ren</u>, Yuexun Huang, Zhaohui Yang, Yuchen Zhu, Tsung-Wei Huang, Tsung-Yi Ho, Zhiding Liang, Antonio Barbalace. <br>
