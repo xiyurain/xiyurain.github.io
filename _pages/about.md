@@ -19,6 +19,11 @@ I've recently obtained my Ph.D. from the [School of Informatics](https://informa
 Ming Zhong, <u>Xiangyu Ren</u>, Jinglei Cheng, Shaohua Li, Zhiding Liang. <br>
 The 49th IEEE/ACM International Conference on Software Engineering (_ICSE ’26_). <br>
 
+* __[TOSEM] Understanding and Boosting Large Language Models for Quantum SDK Version Migration__ <br>
+Ming Zhong, Zhemin Zhang, Zherui Jerry Wang, <u>Xiangyu Ren</u>, Jinglei Cheng, Tsung-Yi Ho, Shaohua Li, Zhiding Liang. <br>
+ACM Transactions on Software Engineering and Methodology (_TOSEM_), just accepted, 2026. <br>
+[[link]](https://doi.org/10.1145/3875023)
+
 ### 2026
 * __[MICRO ’26] A Spatial-Topology Preserving Compiler for Quantum Many-Body Systems Simulation__ <br>
 <u>Xiangyu Ren</u>, Yuexun Huang, Zhaohui Yang, Yuchen Zhu, Tsung-Wei Huang, Tsung-Yi Ho, Zhiding Liang, Antonio Barbalace. <br>
