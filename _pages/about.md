@@ -18,6 +18,7 @@ I've recently obtained my Ph.D. from the [School of Informatics](https://informa
 * __[ICSE ’27] QuTuner: Feature-and Learning-Guided Optimization Pass Tuning for Quantum Compilers__ <br>
 Ming Zhong, <u>Xiangyu Ren</u>, Jinglei Cheng, Shaohua Li, Zhiding Liang. <br>
 The 49th IEEE/ACM International Conference on Software Engineering (_ICSE ’26_). <br>
+[[arxiv]](https://arxiv.org/abs/2607.04586)
 
 * __[TOSEM] Understanding and Boosting Large Language Models for Quantum SDK Version Migration__ <br>
 Ming Zhong, Zhemin Zhang, Zherui Jerry Wang, <u>Xiangyu Ren</u>, Jinglei Cheng, Tsung-Yi Ho, Shaohua Li, Zhiding Liang. <br>
@@ -28,6 +29,7 @@ ACM Transactions on Software Engineering and Methodology (_TOSEM_), just accepte
 * __[MICRO ’26] A Spatial-Topology Preserving Compiler for Quantum Many-Body Systems Simulation__ <br>
 <u>Xiangyu Ren</u>, Yuexun Huang, Zhaohui Yang, Yuchen Zhu, Tsung-Wei Huang, Tsung-Yi Ho, Zhiding Liang, Antonio Barbalace. <br>
 The 59th IEEE/ACM International Symposium on Microarchitecture (_MICRO ’26_). <br>
+[[arxiv]](https://arxiv.org/abs/2609.01771) [[code]](https://github.com/xiyurain/GadIR)
 
 * __[ISCA ’26] Suppressing the Erasure Error of Fusion Operation in Photonic Quantum Computing__ <br>
 <u>Xiangyu Ren</u>, Yuexun Huang, Zhemin Zhang, Yuchen Zhu, Tsung-Yi Ho, Antonio Barbalace, Zhiding Liang. <br>
@@ -37,12 +39,12 @@ The 53rd Annual International Symposium on Computer Architecture (_ISCA ’26_).
 * __[ISCA ’26] Efficient Qubit Routing for Diverse Quantum ISAs via Canonical Representation__ <br>
 Zhaohui Yang, Kai Zhang, Xinyang Tian, <u>Xiangyu Ren</u>, Yingjian Liu, Yunfeng Li, Dawei Ding, Jianxin Chen, Yuan Xie. <br>
 The 53rd Annual International Symposium on Computer Architecture (_ISCA ’26_). <br>
-[[arxiv]](https://arxiv.org/abs/2511.04608v3)
+[[arxiv]](https://arxiv.org/abs/2511.04608v3) [[link]](https://doi.org/10.1109/ISCA66397.2026.00162)
 
 * __[DAC ’26] Compiler Framework for Directional Transport in Zoned Neutral-Atom Systems with AOD Assistance: A Hybrid Remote CZ Approach__ <br>
 Lingyi Kong, Chen Huang, Zhemin Zhang, Yidong Zhou, <u>Xiangyu Ren</u>, Shaochen Li and Zhiding Liang. <br>
 The 63nd ACM/IEEE Design Automation Conference (_DAC ’26_). <br>
-[[arxiv]](https://arxiv.org/pdf/2604.11000)
+[[arxiv]](https://arxiv.org/pdf/2604.11000) [[link]](https://doi.org/10.1145/3770743.3804196)
 
 * __[ICCAD ’26] A Compilation Framework for Quantum Circuits with Mid-Circuit Measurement Error Awareness__ <br>
 Ming Zhong, Zhemin Zhang, <u>Xiangyu Ren</u>, Chenghong Zhu, Siyuan Niu, Zhiding Liang. <br>
@@ -57,7 +59,7 @@ Ming Zhong, <u>Xiangyu Ren</u>, Jinglei Cheng, Shaohua Li, Zhiding Liang. <br>
 * __[DAC ’25] A Scalable and Robust Compilation Framework for Emitter-Photonic Graph State__ <br>
 <u>Xiangyu Ren</u>, Yuexun Huang, Zhiding Liang, Antonio Barbalace. <br>
 The 62nd ACM/IEEE Design Automation Conference (_DAC ’25_). <br>
-[[arxiv]](https://arxiv.org/pdf/2503.16346)
+[[arxiv]](https://arxiv.org/pdf/2503.16346) [[link]](https://doi.org/10.1109/DAC63849.2025.11132949)
 
 * __[SIGMETRICS ’25] Space-time Peer-to-Peer Distribution of Multi-party Entanglement for Any Quantum Network__ <br>
 Yuexun Huang, <u>Xiangyu Ren</u>, Bikun Li, Yat Wong, Zhiding Liang, Liang Jiang. <br>
